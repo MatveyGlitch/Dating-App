@@ -1,0 +1,16 @@
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\bin\Debug\DatingApp.exe.config
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\bin\Debug\DatingApp.exe
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\bin\Debug\DatingApp.pdb
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.csproj.AssemblyReference.cache
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.CAuthorizeDialog.resources
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.Properties.Resources.resources
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.csproj.GenerateResource.cache
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.csproj.CoreCompileInputs.cache
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.exe
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.pdb
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.exe.config
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.CRegisterDialog.resources
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.CMainUserWindow.resources
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.CUserProfileView.resources
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.CChatWindow.resources
+C:\Users\Zalman\source\repos\DatingApp\DatingApp\obj\Debug\DatingApp.CAdminWindow.resources
